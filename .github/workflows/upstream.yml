@@ -232,7 +232,8 @@ jobs:
             "lang/lua/lua-neturl:lua-neturl,\
              net/rtp2httpd:rtp2httpd,\
              net/dae:dae,\
-             net/daed:daed"
+             net/daed:daed,\
+             net/3proxy:3proxy"
 
           # 同步immortalwrt/luci
           sync_repo "github.com/immortalwrt/luci.git" "master" "tmp_immortalwrt-luci" \
