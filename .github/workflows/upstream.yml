@@ -250,6 +250,8 @@ jobs:
             chinadns-ng:chinadns-ng,\
             dns2socks:dns2socks,\
             dns2tcp:dns2tcp,\
+            geo2txt:geo2txt,\
+            geoview:geoview,\
             gn:gn,\
             hysteria:hysteria,\
             ipt2socks:ipt2socks,\
@@ -275,7 +277,6 @@ jobs:
             v2raya:v2raya,\
             xray-core:xray-core,\
             xray-plugin:xray-plugin,\
-            geoview:geoview,\
             luci-app-fchomo:luci-app-fchomo,\
             luci-app-nikki:luci-app-nikki,\
             luci-app-openclash:luci-app-openclash"
